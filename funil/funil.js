@@ -407,7 +407,7 @@
       dores.length ? `\n*Me identifiquei com:*\n- ${dores.join('\n- ')}` : null,
     ].filter((l) => l !== null).join('\n');
     const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
-    window.open(url, '_blank', 'noopener');
+    try { window.open(url, '_blank', 'noopener'); } catch (_) { /* o botão abaixo cobre */ }
     body.innerHTML = `<div class="analyzing q">
       <div class="gauge" style="--v:100;margin:0 auto 26px"><strong>✓</strong></div>
       <h2>Pronto, ${esc(nome.split(' ')[0])}!</h2>
