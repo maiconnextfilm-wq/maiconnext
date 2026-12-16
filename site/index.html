@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Next Film — Produtora audiovisual | Florianópolis e São Paulo</title>
+  <meta name="description" content="Produtora audiovisual em Florianópolis e São Paulo. Vídeos institucionais, conteúdo para redes sociais, videoclipes, aftermovies, transmissões ao vivo, animação e pós-produção." />
+  <meta property="og:title" content="Next Film — Produtora audiovisual" />
+  <meta property="og:description" content="Filmes para marcas, artistas e eventos. Florianópolis e São Paulo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/proposta.webp" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link rel="preload" href="assets/fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#servicos">Pular para os serviços</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="topo">
+    <a class="nav__logo" href="#topo" aria-label="Next Film, início">
+      <img src="assets/img/logo-next.png" alt="Next — a film company" width="120" height="86" />
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como trabalhamos</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="btn btn--small" href="#orcamento">Pedir orçamento</a>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+  </header>
+  <div class="menu-mobile" id="menu-mobile" hidden>
+    <a href="#servicos">Serviços</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#orcamento">Pedir orçamento</a>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/img/pista.webp" alt="" class="hero__poster" />
+        <div class="hero__video" data-yt="lb5MCW6wjdM"></div>
+        <div class="hero__shade"></div>
+      </div>
+      <div class="viewfinder" aria-hidden="true">
+        <span class="vf vf--tl"></span><span class="vf vf--tr"></span><span class="vf vf--bl"></span><span class="vf vf--br"></span>
+        <div class="vf__rec"><i></i>REC</div>
+        <div class="vf__tc" id="timecode">00:00:00:00</div>
+        <div class="vf__meta">4K · 24 FPS · ISO 800</div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow">Produtora audiovisual · Florianópolis &amp; São Paulo</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Sua história</span></span>
+          <span class="line"><span>merece <em>cinema.</em></span></span>
+        </h1>
+        <p class="hero__lead">Filmamos marcas, artistas e eventos com linguagem de cinema e entregamos pronto para cada tela — do telão ao Reels.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#orcamento">Quero um orçamento</a>
+          <a class="btn btn--ghost" href="#servicos">Ver o que fazemos</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#clientes" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <!-- ============ CLIENTES ============ -->
+    <section class="clients" id="clientes" aria-label="Clientes">
+      <p class="clients__label">Quem já colocou a marca em cena com a gente</p>
+      <div class="marquee">
+        <div class="marquee__track">
+          <img src="assets/clientes/fiberschool.png" alt="Fiberschool" />
+          <img src="assets/clientes/mvuka.png" alt="Mvuka" />
+          <img src="assets/clientes/john-bull.png" alt="John Bull Floripa" />
+          <img src="assets/clientes/baile-da-brum.png" alt="Baile da Brum" />
+          <img src="assets/clientes/flowspec.png" alt="Flowspec" />
+          <img src="assets/clientes/troop.png" alt="Troop" />
+          <img src="assets/clientes/creamy.png" alt="Creamy" />
+          <img src="assets/clientes/bar-de-raiz.png" alt="Bar de Raiz" />
+          <img src="assets/clientes/especiarias-sonoras.png" alt="Especiarias Sonoras" />
+          <img src="assets/clientes/dj-juanita.png" alt="DJ Juanita" />
+          <img src="assets/clientes/mary-jane.png" alt="Mary Jane" />
+          <img src="assets/clientes/cliente-g.png" alt="Cliente" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS: A ILHA DE EDIÇÃO ============ -->
+    <section class="services" id="servicos">
+      <div class="section-head">
+        <p class="eyebrow"><span class="num">01</span> O que fazemos</p>
+        <h2>Uma produtora inteira.<br /><em>Três frentes.</em></h2>
+        <p class="section-head__lead">Escolha quem você é e veja o que faz sentido para o seu projeto. Clique em qualquer serviço para assistir no monitor.</p>
+      </div>
+
+      <div class="audience" role="tablist" aria-label="Filtrar serviços por perfil">
+        <button role="tab" aria-selected="true" data-filter="todos">Todos <small>12</small></button>
+        <button role="tab" aria-selected="false" data-filter="marcas"><i class="dot dot--marcas"></i>Marcas &amp; empresas</button>
+        <button role="tab" aria-selected="false" data-filter="musica"><i class="dot dot--musica"></i>Artistas &amp; música</button>
+        <button role="tab" aria-selected="false" data-filter="eventos"><i class="dot dot--eventos"></i>Eventos &amp; experiências</button>
+        <button role="tab" aria-selected="false" data-filter="pos"><i class="dot dot--pos"></i>Pós &amp; técnica</button>
+      </div>
+
+      <div class="suite">
+        <!-- Monitor -->
+        <article class="monitor" aria-live="polite">
+          <div class="monitor__screen">
+            <img class="monitor__poster" alt="" />
+            <div class="monitor__player"></div>
+            <button class="monitor__play" aria-label="Assistir">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>
+              <span>Assistir</span>
+            </button>
+            <div class="monitor__hud" aria-hidden="true">
+              <span class="monitor__clip">CLIP 01</span>
+              <span class="monitor__tc">00:00:00:00</span>
+            </div>
+          </div>
+          <div class="monitor__info">
+            <p class="monitor__frente"></p>
+            <h3 class="monitor__title"></h3>
+            <p class="monitor__desc"></p>
+            <div class="monitor__cols">
+              <div>
+                <h4>O que entregamos</h4>
+                <ul class="monitor__entregas"></ul>
+              </div>
+              <div>
+                <h4>Ideal para</h4>
+                <p class="monitor__ideal"></p>
+              </div>
+            </div>
+            <a class="btn monitor__cta" href="#orcamento">Quero esse serviço</a>
+          </div>
+        </article>
+
+        <!-- Bin / lista de clipes -->
+        <div class="bin">
+          <div class="bin__head"><span>Projeto: NEXT_SERVICOS</span><span class="bin__count">12 clipes</span></div>
+          <ol class="bin__list" id="bin"></ol>
+        </div>
+      </div>
+
+      <!-- Timeline decorativa e navegável -->
+      <div class="timeline" aria-hidden="true">
+        <div class="timeline__ruler" id="ruler"></div>
+        <div class="timeline__tracks" id="tracks"></div>
+        <div class="timeline__playhead" id="playhead"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="process" id="processo">
+      <div class="section-head">
+        <p class="eyebrow"><span class="num">02</span> Como trabalhamos</p>
+        <h2>Do briefing à estreia,<br /><em>sem você se preocupar.</em></h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__tc">00:00</span>
+          <h3>Briefing</h3>
+          <p>Uma conversa para entender objetivo, público, prazo e verba. Saímos dela com uma proposta clara.</p>
+        </li>
+        <li class="step">
+          <span class="step__tc">01:00</span>
+          <h3>Pré-produção</h3>
+          <p>Roteiro, referências visuais, locação, equipe e cronograma aprovados antes de ligar a câmera.</p>
+        </li>
+        <li class="step">
+          <span class="step__tc">02:00</span>
+          <h3>Set</h3>
+          <p>Captação com equipe enxuta e equipamento de cinema: câmeras 4K, luz, áudio direto e drone.</p>
+        </li>
+        <li class="step">
+          <span class="step__tc">03:00</span>
+          <h3>Pós-produção</h3>
+          <p>Montagem, color grading, desenho de som e motion graphics. Rodadas de ajuste combinadas desde o início.</p>
+        </li>
+        <li class="step">
+          <span class="step__tc">04:00</span>
+          <h3>Estreia</h3>
+          <p>Entrega em todos os formatos que você precisa, com versões e cortes prontos para publicar.</p>
+        </li>
+      </ol>
+      <div class="formats" aria-label="Formatos de entrega">
+        <div class="format"><span class="ratio ratio--169"></span>16:9<small>YouTube, site, telão</small></div>
+        <div class="format"><span class="ratio ratio--916"></span>9:16<small>Reels, TikTok, Stories</small></div>
+        <div class="format"><span class="ratio ratio--11"></span>1:1<small>Feed e anúncios</small></div>
+        <div class="format"><span class="ratio ratio--45"></span>4:5<small>Feed do Instagram</small></div>
+      </div>
+    </section>
+
+    <!-- ============ TRABALHOS ============ -->
+    <section class="works" id="trabalhos">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="eyebrow"><span class="num">03</span> Trabalhos</p>
+          <h2>Em cartaz.</h2>
+        </div>
+        <a class="link-arrow" href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener">Mais no Instagram @thenextfilm</a>
+      </div>
+      <div class="works__grid">
+        <button class="work work--big" data-yt="lb5MCW6wjdM" data-fallback="assets/img/pista.webp"><span class="work__tag">Showreel</span><span class="work__title">Next Film — Reel</span></button>
+        <button class="work" data-yt="hp4Fb8_gtKE" data-fallback="assets/img/dj-mvuka.webp"><span class="work__tag">Aftermovie</span><span class="work__title">Festa &amp; pista</span></button>
+        <button class="work" data-yt="pL2cCzqGG7g" data-fallback="assets/img/proposta.webp"><span class="work__tag">Videoclipe</span><span class="work__title">Música em imagem</span></button>
+        <button class="work" data-yt="64BYyJghiJ4" data-fallback="assets/img/pista.webp"><span class="work__tag">Live &amp; transmissão</span><span class="work__title">Ao vivo, multicâmera</span></button>
+        <button class="work" data-yt="myOjctrcutA" data-fallback="assets/img/dj-mvuka.webp"><span class="work__tag">Aftermovie</span><span class="work__title">A noite inteira em minutos</span></button>
+        <button class="work" data-yt="-kzGqB-XcV0" data-fallback="assets/img/proposta.webp"><span class="work__tag">Videoclipe</span><span class="work__title">Narrativa visual</span></button>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about" id="sobre">
+      <figure class="about__img">
+        <img src="assets/img/dj-mvuka.webp" alt="Bastidores de uma captação da Next Film em uma festa" loading="lazy" />
+        <figcaption>A film by Next Film</figcaption>
+      </figure>
+      <div class="about__text">
+        <p class="eyebrow"><span class="num">04</span> Sobre a Next</p>
+        <h2>Cada história merece ser contada <em>de um jeito só dela.</em></h2>
+        <p>Somos uma produtora audiovisual que nasceu na pista, no palco e no set. Do aftermovie de uma festa ao institucional de uma empresa, levamos o mesmo cuidado de cinema: roteiro, luz, ritmo e som pensados para emocionar e conectar.</p>
+        <p>Atuamos entre <strong>Florianópolis</strong> e <strong>São Paulo</strong> e viajamos com a equipe para onde a história estiver.</p>
+        <ul class="about__pillars">
+          <li><strong>Olhar de cinema</strong> em qualquer formato</li>
+          <li><strong>Equipe enxuta</strong>, ágil no set e na pós</li>
+          <li><strong>Pronto para publicar</strong>, em todas as telas</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ORÇAMENTO ============ -->
+    <section class="quote" id="orcamento">
+      <div class="quote__intro">
+        <p class="eyebrow"><span class="num">05</span> Orçamento</p>
+        <h2>Monte seu briefing <em>em 30 segundos.</em></h2>
+        <p>Marque o que você precisa e a mensagem chega pronta no nosso WhatsApp. Respondemos com os próximos passos.</p>
+        <ul class="contact-list">
+          <li><span>WhatsApp</span><a href="https://wa.me/5551998337999" target="_blank" rel="noopener">+55 51 99833-7999</a></li>
+          <li><span>E-mail</span><a href="mailto:nextfilm.pro@gmail.com">nextfilm.pro@gmail.com</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener">@thenextfilm</a></li>
+          <li><span>Onde</span>Florianópolis-SC e São Paulo-SP</li>
+        </ul>
+      </div>
+
+      <form class="brief" id="brief" novalidate>
+        <fieldset>
+          <legend>1. Quem é você?</legend>
+          <div class="chips" data-name="perfil" data-single>
+            <label><input type="radio" name="perfil" value="Marca / empresa" checked /><span>Marca / empresa</span></label>
+            <label><input type="radio" name="perfil" value="Artista / música" /><span>Artista / música</span></label>
+            <label><input type="radio" name="perfil" value="Evento / festa" /><span>Evento / festa</span></label>
+            <label><input type="radio" name="perfil" value="Agência" /><span>Agência</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. O que você precisa?</legend>
+          <div class="chips" id="brief-servicos"></div>
+        </fieldset>
+        <fieldset class="brief__row">
+          <label class="field">
+            <span>3. Para quando?</span>
+            <select name="prazo">
+              <option>Ainda sem data</option>
+              <option>Este mês</option>
+              <option>Próximos 2 meses</option>
+              <option>Daqui a 3 meses ou mais</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Cidade do projeto</span>
+            <input type="text" name="cidade" placeholder="Ex.: Florianópolis" />
+          </label>
+        </fieldset>
+        <fieldset class="brief__row">
+          <label class="field">
+            <span>Seu nome</span>
+            <input type="text" name="nome" placeholder="Como podemos te chamar?" autocomplete="name" />
+          </label>
+          <label class="field">
+            <span>Empresa, artista ou evento</span>
+            <input type="text" name="projeto" placeholder="Opcional" />
+          </label>
+        </fieldset>
+        <label class="field">
+          <span>Conte um pouco da ideia</span>
+          <textarea name="ideia" rows="3" placeholder="Objetivo, referências, onde o vídeo vai passar…"></textarea>
+        </label>
+        <div class="brief__submit">
+          <button class="btn btn--wa" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+            Enviar pelo WhatsApp
+          </button>
+          <a class="link-arrow" id="brief-email" href="mailto:nextfilm.pro@gmail.com">Prefiro por e-mail</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============ TRABALHE CONOSCO ============ -->
+    <section class="join">
+      <div>
+        <p class="eyebrow">Trabalhe conosco</p>
+        <h2>Faça parte da próxima geração da Next.</h2>
+        <p>Procuramos gente criativa e apaixonada por audiovisual: filmmakers, editores, coloristas, motion designers e produtores. Mande seu portfólio.</p>
+      </div>
+      <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSd_YXBiHmSDJcApWidNg9Skj6roICY15HrHHAEjS_vP8SUxUw/viewform?usp=header" target="_blank" rel="noopener">Quero me candidatar</a>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__big" aria-hidden="true">NEXT FILM</div>
+    <div class="footer__grid">
+      <div>
+        <img src="assets/img/logo-next.png" alt="Next — a film company" width="90" height="65" />
+        <p>Transformando ideias em experiências audiovisuais.</p>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul id="footer-servicos"></ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5551998337999" target="_blank" rel="noopener">+55 51 99833-7999</a></li>
+          <li><a href="mailto:nextfilm.pro@gmail.com">nextfilm.pro@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener">@thenextfilm</a></li>
+          <li>Florianópolis-SC · São Paulo-SP</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="ano">2026</span> Next Film. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5551998337999" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+  <!-- Lightbox de vídeo -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vídeo">
+    <button class="lightbox__close" aria-label="Fechar">×</button>
+    <div class="lightbox__frame"></div>
+  </dialog>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
