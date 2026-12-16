@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Next Film — Diagnóstico audiovisual gratuito para a sua marca</title>
+  <meta name="description" content="Descubra em 60 segundos qual vídeo a sua marca precisa para vender mais, ser lembrada ou lotar seu evento. Diagnóstico gratuito da Next Film." />
+  <meta property="og:title" content="Qual vídeo a sua marca precisa? Diagnóstico gratuito em 60s" />
+  <meta property="og:description" content="Responda 5 perguntas e receba um plano audiovisual sob medida da Next Film." />
+  <meta property="og:image" content="assets/img/proposta.webp" />
+  <meta name="theme-color" content="#0E0E0F" />
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link rel="preload" href="assets/fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="funil.css" />
+</head>
+<body>
+
+  <!-- ===== Barra superior: um único objetivo ===== -->
+  <header class="top">
+    <a href="#" class="top__logo" aria-label="Next Film"><img src="assets/img/logo-next.png" alt="Next — a film company" width="64" height="46" /></a>
+    <p class="top__msg"><span class="pulse"></span>Diagnóstico audiovisual <strong>gratuito</strong> · resultado na hora</p>
+    <button class="btn btn--sm" data-open-quiz data-origem="topo">Fazer diagnóstico</button>
+  </header>
+
+  <main>
+    <!-- ===== 1. HERO: gancho + clique ===== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/pista.webp" alt="" />
+        <div class="hero__video" data-yt="lb5MCW6wjdM"></div>
+      </div>
+      <div class="hero__inner">
+        <p class="kicker">Para marcas, artistas e eventos</p>
+        <h1>Sua marca posta.<br />Mas alguém <em>lembra</em> dela?</h1>
+        <p class="hero__lead">Responda 5 perguntas e descubra, em 60 segundos, qual vídeo vai fazer a sua marca vender, ser lembrada ou lotar o próximo evento. Você sai com um plano pronto, sem compromisso.</p>
+
+        <button class="cta-big" data-open-quiz data-origem="hero">
+          <span class="cta-big__label">Descobrir qual vídeo eu preciso</span>
+          <span class="cta-big__meta">5 perguntas · 60 segundos · grátis</span>
+          <span class="cta-big__arrow" aria-hidden="true">→</span>
+        </button>
+
+        <div class="hero__quick" role="group" aria-label="Comece pelo seu objetivo">
+          <span>ou comece pelo seu objetivo:</span>
+          <button data-open-quiz data-preset="vender">Vender mais</button>
+          <button data-open-quiz data-preset="marca">Ser lembrado</button>
+          <button data-open-quiz data-preset="evento">Lotar evento</button>
+          <button data-open-quiz data-preset="musica">Lançar música</button>
+        </div>
+      </div>
+      <div class="hero__strip" aria-label="Clientes">
+        <div class="strip">
+          <img src="assets/clientes/fiberschool.png" alt="Fiberschool" />
+          <img src="assets/clientes/mvuka.png" alt="Mvuka" />
+          <img src="assets/clientes/john-bull.png" alt="John Bull Floripa" />
+          <img src="assets/clientes/baile-da-brum.png" alt="Baile da Brum" />
+          <img src="assets/clientes/flowspec.png" alt="Flowspec" />
+          <img src="assets/clientes/troop.png" alt="Troop" />
+          <img src="assets/clientes/creamy.png" alt="Creamy" />
+          <img src="assets/clientes/bar-de-raiz.png" alt="Bar de Raiz" />
+          <img src="assets/clientes/especiarias-sonoras.png" alt="Especiarias Sonoras" />
+          <img src="assets/clientes/dj-juanita.png" alt="DJ Juanita" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. DOR: "isso é você?" (clicável) ===== -->
+    <section class="pain wrap">
+      <p class="kicker kicker--dark">Seja honesto</p>
+      <h2>Quantas dessas<br />são <em>você?</em></h2>
+      <p class="sub">Toque nas frases que descrevem a sua marca hoje.</p>
+      <div class="pain__grid" id="pain">
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Posto toda semana, mas o engajamento não sai do lugar.</button>
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Meus vídeos são feitos no celular e parecem amadores perto do concorrente.</button>
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Não tenho tempo (nem ideia) do que gravar todo mês.</button>
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Já paguei por um vídeo bonito que ninguém viu depois.</button>
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Meu evento acontece e no dia seguinte ninguém lembra.</button>
+        <button class="pain__card" aria-pressed="false"><span class="pain__check"></span>Meu site e meu perfil não mostram o tamanho real do que eu faço.</button>
+      </div>
+      <div class="pain__result" id="pain-result" aria-live="polite">
+        <p id="pain-text">Escolha pelo menos uma frase.</p>
+        <button class="btn" data-open-quiz data-origem="dores" hidden id="pain-cta">Resolver isso: fazer diagnóstico</button>
+      </div>
+    </section>
+
+    <!-- ===== 3. ALÉM DA PRODUÇÃO: o método ===== -->
+    <section class="method">
+      <div class="wrap">
+        <p class="kicker">Não é só filmar</p>
+        <h2>A gente não entrega arquivos.<br /><em>Entrega presença.</em></h2>
+        <p class="sub sub--light">Uma produtora filma o que você pede. A Next pensa no que você precisa, filma com padrão de cinema e entrega tudo pronto para gerar resultado.</p>
+
+        <div class="method__steps" role="tablist" aria-label="Método Next">
+          <button role="tab" aria-selected="true" data-step="0"><b>01</b>Estratégia</button>
+          <button role="tab" aria-selected="false" data-step="1"><b>02</b>Produção</button>
+          <button role="tab" aria-selected="false" data-step="2"><b>03</b>Multiplicação</button>
+          <button role="tab" aria-selected="false" data-step="3"><b>04</b>Presença</button>
+        </div>
+        <div class="method__panel" id="method-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== 4. CALCULADORA: uma diária rende quanto? ===== -->
+    <section class="calc wrap" id="calculadora">
+      <div class="calc__intro">
+        <p class="kicker kicker--dark">Faça a conta</p>
+        <h2>Uma diária de gravação.<br /><em>Quanto conteúdo sai dela?</em></h2>
+        <p class="sub">Arraste e veja. Planejamos a gravação para sair do set com conteúdo para semanas, não um vídeo só.</p>
+      </div>
+      <div class="calc__box">
+        <label class="calc__slider">
+          <span>Diárias de gravação: <output id="calc-dias">1</output></span>
+          <input type="range" id="calc-range" min="1" max="4" value="1" step="1" />
+          <span class="calc__ticks"><i>1</i><i>2</i><i>3</i><i>4</i></span>
+        </label>
+        <div class="calc__toggles" id="calc-toggles">
+          <label><input type="checkbox" value="principal" checked /><span>Vídeo principal</span></label>
+          <label><input type="checkbox" value="reels" checked /><span>Reels / TikTok</span></label>
+          <label><input type="checkbox" value="stories" checked /><span>Stories</span></label>
+          <label><input type="checkbox" value="ads" checked /><span>Cortes para anúncio</span></label>
+        </div>
+        <div class="calc__out">
+          <div class="calc__num"><strong id="out-total">0</strong><span>peças de conteúdo</span></div>
+          <div class="calc__num"><strong id="out-semanas">0</strong><span>semanas postando 3x por semana</span></div>
+        </div>
+        <ul class="calc__list" id="calc-list"></ul>
+        <p class="calc__note">Estimativa média. O número real depende do roteiro e do tipo de gravação.</p>
+        <button class="btn btn--block" data-open-quiz data-origem="calculadora">Quero planejar minha diária</button>
+      </div>
+    </section>
+
+    <!-- ===== 5. PROVA: trabalhos ===== -->
+    <section class="proof">
+      <div class="wrap">
+        <div class="proof__head">
+          <div>
+            <p class="kicker">Em cartaz</p>
+            <h2>Clique e veja<br /><em>o padrão Next.</em></h2>
+          </div>
+          <p class="sub sub--light">Aftermovies, videoclipes, lives e filmes de marca.</p>
+        </div>
+        <div class="proof__rail" id="proof">
+          <button class="reel" data-yt="lb5MCW6wjdM" data-fb="assets/img/pista.webp"><span>Showreel</span></button>
+          <button class="reel" data-yt="hp4Fb8_gtKE" data-fb="assets/img/dj-mvuka.webp"><span>Aftermovie</span></button>
+          <button class="reel" data-yt="pL2cCzqGG7g" data-fb="assets/img/proposta.webp"><span>Videoclipe</span></button>
+          <button class="reel" data-yt="64BYyJghiJ4" data-fb="assets/img/pista.webp"><span>Live set</span></button>
+          <button class="reel" data-yt="myOjctrcutA" data-fb="assets/img/dj-mvuka.webp"><span>Aftermovie</span></button>
+          <button class="reel" data-yt="-kzGqB-XcV0" data-fb="assets/img/proposta.webp"><span>Videoclipe</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. OFERTA ===== -->
+    <section class="offer wrap">
+      <div class="offer__card">
+        <div>
+          <p class="kicker kicker--dark">O que você recebe no diagnóstico</p>
+          <h2>Grátis. Em 60 segundos.<br /><em>Sem compromisso.</em></h2>
+        </div>
+        <ul class="offer__list">
+          <li><b>1</b><div><strong>Sua nota de presença audiovisual</strong>De 0 a 100, com o que está te segurando hoje.</div></li>
+          <li><b>2</b><div><strong>O formato de vídeo certo para o seu objetivo</strong>Vender, ser lembrado, lotar evento ou lançar música.</div></li>
+          <li><b>3</b><div><strong>Um plano de 4 semanas</strong>Do roteiro à publicação, com as peças que você vai ter.</div></li>
+          <li><b>4</b><div><strong>Conversa com a equipe Next</strong>No WhatsApp, para transformar o plano em proposta.</div></li>
+        </ul>
+        <button class="cta-big cta-big--dark" data-open-quiz data-origem="oferta">
+          <span class="cta-big__label">Começar meu diagnóstico</span>
+          <span class="cta-big__meta">leva menos de 1 minuto</span>
+          <span class="cta-big__arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== 7. FAQ / objeções ===== -->
+    <section class="faq wrap">
+      <h2>Perguntas que<br /><em>todo mundo faz.</em></h2>
+      <div class="faq__list">
+        <details><summary>Quanto custa um vídeo com a Next?</summary><p>Depende do objetivo, do número de diárias e das peças. Por isso começamos pelo diagnóstico: com ele montamos uma proposta do tamanho certo para o seu momento, sem você pagar por aquilo de que não precisa.</p></details>
+        <details><summary>Vocês atendem fora de Florianópolis e São Paulo?</summary><p>Sim. Nossa base é em Florianópolis e São Paulo, e a equipe viaja para onde o projeto estiver.</p></details>
+        <details><summary>Eu não sei o que gravar. Isso é problema?</summary><p>Não. Esse é o nosso trabalho: a estratégia e o roteiro fazem parte do processo. Você chega com o objetivo e a gente desenha o conteúdo.</p></details>
+        <details><summary>Preciso aparecer na frente da câmera?</summary><p>Só se fizer sentido. Dá para contar a sua história com equipe, clientes, produto, bastidores e motion graphics.</p></details>
+        <details><summary>Quanto tempo leva?</summary><p>Um projeto típico leva cerca de 4 semanas, do briefing à publicação. Aftermovies e coberturas podem ter um teaser já no dia seguinte ao evento.</p></details>
+        <details><summary>Vocês fazem só vídeo para empresa?</summary><p>Não. Fazemos videoclipes, live sets, aftermovies, transmissões ao vivo, animação e pós-produção também. O diagnóstico identifica qual é o seu caso.</p></details>
+      </div>
+    </section>
+
+    <!-- ===== 8. CTA FINAL ===== -->
+    <section class="final">
+      <h2>Sua próxima cena<br />começa com <em>um clique.</em></h2>
+      <button class="cta-big" data-open-quiz data-origem="final">
+        <span class="cta-big__label">Fazer meu diagnóstico grátis</span>
+        <span class="cta-big__meta">5 perguntas · resultado na hora</span>
+        <span class="cta-big__arrow" aria-hidden="true">→</span>
+      </button>
+      <p class="final__alt">Prefere falar direto? <a href="https://wa.me/5551998337999" target="_blank" rel="noopener" data-track="whatsapp_direto">Chame no WhatsApp</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <img src="assets/img/logo-next.png" alt="Next — a film company" width="70" height="50" />
+    <p>Next Film · Florianópolis-SC e São Paulo-SP · <a href="mailto:nextfilm.pro@gmail.com">nextfilm.pro@gmail.com</a> · <a href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener">@thenextfilm</a></p>
+    <p class="foot__small">© <span id="ano">2026</span> Next Film. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Barra fixa no celular -->
+  <div class="sticky" id="sticky">
+    <button class="btn btn--block" data-open-quiz data-origem="barra_mobile">Descobrir qual vídeo eu preciso →</button>
+  </div>
+
+  <!-- ===== QUIZ (tela cheia) ===== -->
+  <dialog class="quiz" id="quiz" aria-label="Diagnóstico audiovisual">
+    <div class="quiz__top">
+      <img src="assets/img/logo-next.png" alt="" width="54" height="39" />
+      <div class="quiz__progress"><i id="quiz-bar"></i></div>
+      <span class="quiz__count" id="quiz-count">1/5</span>
+      <button class="quiz__close" aria-label="Fechar diagnóstico">×</button>
+    </div>
+    <div class="quiz__body" id="quiz-body"></div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Vídeo">
+    <button class="lightbox__close" aria-label="Fechar">×</button>
+    <div class="lightbox__frame"></div>
+  </dialog>
+
+  <script src="funil.js" defer></script>
+</body>
+</html>
