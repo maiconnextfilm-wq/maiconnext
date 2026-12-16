@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Next Film — Estúdio audiovisual</title>
+  <meta name="claude:search" content="Site institucional de um estúdio audiovisual com soluções apresentadas como produtos: marca, redes sociais, eventos, ao vivo, música e pós-produção. Abre com uma contagem de filme e a palavra NEXT que vira janela para a imagem ao rolar; tem manifesto que acende palavra por palavra, cartões empilhados e uma faixa de trabalhos que corre na horizontal. Laranja intenso, branco e preto." />
+  <meta name="description" content="Next Film é um estúdio audiovisual em Florianópolis e São Paulo. Soluções em vídeo para marcas, redes sociais, eventos, transmissões ao vivo, música e pós-produção." />
+  <meta property="og:title" content="Next Film — Estúdio audiovisual" />
+  <meta property="og:description" content="Soluções em vídeo para marcas, artistas e eventos. Florianópolis e São Paulo." />
+  <meta property="og:image" content="assets/img/pista.webp" />
+  <meta name="theme-color" content="#FF4A1C" />
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link rel="preload" href="assets/fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="estudio.css" />
+</head>
+<body>
+  <!-- Contagem de abertura (película) -->
+  <div class="leader" id="leader" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" /><circle cx="100" cy="100" r="70" /><line x1="100" y1="0" x2="100" y2="200" /><line x1="0" y1="100" x2="200" y2="100" /></svg>
+    <div class="leader__sweep"></div>
+    <span class="leader__n" id="leader-n">3</span>
+  </div>
+
+  <header class="hd" id="hd">
+    <a href="#inicio" class="hd__logo" aria-label="Next Film, início"><img src="assets/img/logo-next.png" alt="Next — a film company" width="70" height="50" /></a>
+    <nav class="hd__nav" aria-label="Principal">
+      <a href="#estudio">Estúdio</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#clientes">Clientes</a>
+    </nav>
+    <a class="hd__cta" href="#contato">Vamos filmar <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <!-- 1. NEXT vira janela -->
+    <section class="intro" id="inicio" aria-label="Next Film">
+      <div class="intro__stick">
+        <div class="intro__media" aria-hidden="true">
+          <img src="assets/img/pista.webp" alt="" />
+          <div class="intro__video" data-yt="lb5MCW6wjdM"></div>
+        </div>
+        <svg class="intro__mask" id="mask" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <mask id="hole">
+              <rect width="100%" height="100%" fill="#fff" />
+              <text id="word" x="50%" y="50%" text-anchor="middle" dominant-baseline="central">NEXT</text>
+            </mask>
+          </defs>
+          <rect width="100%" height="100%" fill="var(--orange)" mask="url(#hole)" />
+        </svg>
+        <div class="intro__top">
+          <p>Estúdio audiovisual</p>
+          <p>Florianópolis · São Paulo</p>
+        </div>
+        <div class="intro__bottom">
+          <h1>Filmes, conteúdo e transmissões para marcas, artistas e eventos.</h1>
+          <span class="intro__hint">Role para entrar</span>
+        </div>
+        <div class="intro__after">
+          <p>A film company</p>
+          <h2>Contamos histórias que as pessoas querem ver até o fim.</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Manifesto -->
+    <section class="manifesto" id="estudio">
+      <div class="wrap">
+        <p class="label">O estúdio</p>
+        <p class="manifesto__text" id="manifesto">A Next nasceu na pista, no palco e no set. Hoje é um estúdio que pensa, filma e entrega conteúdo para marcas que querem ser lembradas. Juntamos estratégia, linguagem de cinema e velocidade de rede social, para que cada vídeo tenha um motivo para existir e um lugar para chegar.</p>
+        <div class="principles">
+          <article>
+            <h3>Cinema em qualquer formato</h3>
+            <p>Luz, enquadramento e ritmo de cinema, do filme de três minutos ao Reels de quinze segundos.</p>
+          </article>
+          <article>
+            <h3>Estratégia antes da câmera</h3>
+            <p>Começamos pelo objetivo e pelo público. O roteiro vem depois, e a câmera só no fim.</p>
+          </article>
+          <article>
+            <h3>Uma gravação, muitas telas</h3>
+            <p>Cada diária é planejada para render peças para site, feed, stories, anúncios e telão.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Soluções (cartões empilhados) -->
+    <section class="solutions" id="solucoes">
+      <div class="wrap">
+        <div class="solutions__head">
+          <p class="label">Soluções</p>
+          <h2>Seis soluções.<br />Uma equipe do roteiro à entrega.</h2>
+          <p>Escolha pelo que você precisa resolver, não pelo formato. Cada solução já inclui roteiro, produção e pós.</p>
+        </div>
+
+        <div class="stack" id="stack">
+          <article class="sol" style="--c:#FF4A1C" id="next-brand">
+            <div class="sol__info">
+              <span class="sol__n">01</span>
+              <h3>Next <b>Brand</b></h3>
+              <p class="sol__promise">Mostrar quem você é, e por que confiar em você.</p>
+              <ul class="sol__tags"><li>Vídeo institucional</li><li>Filme de marca</li><li>Filme de produto</li><li>Depoimentos de clientes</li></ul>
+              <p class="sol__for"><strong>Para</strong> empresas, marcas e negócios que precisam de um vídeo que represente o tamanho real do que fazem.</p>
+              <a class="sol__cta" data-sol="Next Brand" href="#contato">Conversar sobre Next Brand →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/proposta.webp" alt="Cena de filme da Next Film" loading="lazy" /></div>
+          </article>
+
+          <article class="sol" style="--c:#FFD166" id="next-social">
+            <div class="sol__info">
+              <span class="sol__n">02</span>
+              <h3>Next <b>Social</b></h3>
+              <p class="sol__promise">Aparecer toda semana, com cara de marca grande.</p>
+              <ul class="sol__tags"><li>Reels e TikTok</li><li>Stories</li><li>Pautas mensais</li><li>Gravação em lote</li><li>Cortes para anúncio</li></ul>
+              <p class="sol__for"><strong>Para</strong> marcas que precisam de constância nas redes sem montar uma equipe de vídeo interna.</p>
+              <a class="sol__cta" data-sol="Next Social" href="#contato">Conversar sobre Next Social →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/pista.webp" alt="Pista lotada filmada pela Next Film" loading="lazy" /></div>
+          </article>
+
+          <article class="sol" style="--c:#7CE0C3" id="next-events">
+            <div class="sol__info">
+              <span class="sol__n">03</span>
+              <h3>Next <b>Events</b></h3>
+              <p class="sol__promise">Fazer o seu evento durar muito mais que uma noite.</p>
+              <ul class="sol__tags"><li>Aftermovie</li><li>Teaser em 24h</li><li>Cobertura completa</li><li>Palestras gravadas</li><li>Drone</li></ul>
+              <p class="sol__for"><strong>Para</strong> festas, festivais, congressos, feiras e eventos corporativos.</p>
+              <a class="sol__cta" data-sol="Next Events" href="#contato">Conversar sobre Next Events →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/dj-mvuka.webp" alt="DJ em festa filmada pela Next Film" loading="lazy" /></div>
+          </article>
+
+          <article class="sol" style="--c:#8FB8FF" id="next-live">
+            <div class="sol__info">
+              <span class="sol__n">04</span>
+              <h3>Next <b>Live</b></h3>
+              <p class="sol__promise">Levar quem não está lá para dentro do evento.</p>
+              <ul class="sol__tags"><li>Transmissão ao vivo</li><li>Multicâmera</li><li>Live sets</li><li>Grafismos ao vivo</li><li>Gravação integral</li></ul>
+              <p class="sol__for"><strong>Para</strong> shows, conferências, lançamentos e DJs que querem o set registrado como show.</p>
+              <a class="sol__cta" data-sol="Next Live" href="#contato">Conversar sobre Next Live →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/pista.webp" alt="Show transmitido ao vivo" loading="lazy" /></div>
+          </article>
+
+          <article class="sol" style="--c:#C9A2FF" id="next-music">
+            <div class="sol__info">
+              <span class="sol__n">05</span>
+              <h3>Next <b>Music</b></h3>
+              <p class="sol__promise">Dar imagem à sua música.</p>
+              <ul class="sol__tags"><li>Videoclipes</li><li>Visualizers</li><li>Teasers de lançamento</li><li>Conteúdo para artistas</li></ul>
+              <p class="sol__for"><strong>Para</strong> artistas, DJs, bandas, selos e produtores musicais.</p>
+              <a class="sol__cta" data-sol="Next Music" href="#contato">Conversar sobre Next Music →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/proposta.webp" alt="Cena de videoclipe" loading="lazy" /></div>
+          </article>
+
+          <article class="sol" style="--c:#F4F1EA" id="next-studio">
+            <div class="sol__info">
+              <span class="sol__n">06</span>
+              <h3>Next <b>Studio</b></h3>
+              <p class="sol__promise">Acabamento de cinema para qualquer material.</p>
+              <ul class="sol__tags"><li>Edição</li><li>Color grading</li><li>Desenho de som</li><li>Motion graphics</li><li>Animação 2D/3D</li></ul>
+              <p class="sol__for"><strong>Para</strong> agências, criadores e marcas que já têm imagens e querem um acabamento profissional.</p>
+              <a class="sol__cta" data-sol="Next Studio" href="#contato">Conversar sobre Next Studio →</a>
+            </div>
+            <div class="sol__img"><img src="assets/img/dj-mvuka.webp" alt="Ilha de pós-produção" loading="lazy" /></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Trabalhos: faixa horizontal -->
+    <section class="reel" id="trabalhos" aria-label="Trabalhos">
+      <div class="reel__stick">
+        <div class="reel__head wrap">
+          <p class="label">Trabalhos</p>
+          <h2>Em movimento.</h2>
+          <div class="reel__bar" aria-hidden="true"><i id="reel-bar"></i></div>
+        </div>
+        <div class="reel__track" id="reel-track">
+          <button class="shot" data-yt="lb5MCW6wjdM" data-img="assets/img/pista.webp"><span>Showreel</span><b>Next Film</b></button>
+          <button class="shot" data-yt="hp4Fb8_gtKE" data-img="assets/img/dj-mvuka.webp"><span>Next Events</span><b>Aftermovie</b></button>
+          <button class="shot" data-yt="pL2cCzqGG7g" data-img="assets/img/proposta.webp"><span>Next Music</span><b>Videoclipe</b></button>
+          <button class="shot" data-yt="64BYyJghiJ4" data-img="assets/img/pista.webp"><span>Next Live</span><b>Live set</b></button>
+          <button class="shot" data-yt="myOjctrcutA" data-img="assets/img/dj-mvuka.webp"><span>Next Events</span><b>Aftermovie</b></button>
+          <button class="shot" data-yt="-kzGqB-XcV0" data-img="assets/img/proposta.webp"><span>Next Music</span><b>Videoclipe</b></button>
+          <a class="shot shot--more" href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener"><span>Instagram</span><b>Mais no @thenextfilm ↗</b></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Clientes -->
+    <section class="clients" id="clientes">
+      <div class="wrap">
+        <p class="label">Clientes</p>
+        <h2>Quem já passou pelas nossas lentes.</h2>
+        <ul class="clients__grid">
+          <li><img src="assets/clientes/fiberschool.png" alt="Fiberschool" loading="lazy" /></li>
+          <li><img src="assets/clientes/flowspec.png" alt="Flowspec" loading="lazy" /></li>
+          <li><img src="assets/clientes/john-bull.png" alt="John Bull Floripa" loading="lazy" /></li>
+          <li><img src="assets/clientes/mvuka.png" alt="Mvuka" loading="lazy" /></li>
+          <li><img src="assets/clientes/baile-da-brum.png" alt="Baile da Brum" loading="lazy" /></li>
+          <li><img src="assets/clientes/troop.png" alt="Troop" loading="lazy" /></li>
+          <li><img src="assets/clientes/creamy.png" alt="Creamy" loading="lazy" /></li>
+          <li><img src="assets/clientes/bar-de-raiz.png" alt="Bar de Raiz" loading="lazy" /></li>
+          <li><img src="assets/clientes/especiarias-sonoras.png" alt="Especiarias Sonoras" loading="lazy" /></li>
+          <li><img src="assets/clientes/dj-juanita.png" alt="DJ Juanita" loading="lazy" /></li>
+          <li><img src="assets/clientes/mary-jane.png" alt="Mary Jane" loading="lazy" /></li>
+          <li><img src="assets/clientes/cliente-g.png" alt="Cliente" loading="lazy" /></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Contato -->
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <p class="label label--ink">Contato</p>
+        <h2 class="contact__big">Vamos<br />filmar?</h2>
+        <div class="contact__grid">
+          <div class="contact__pick">
+            <p>Sobre o que você quer conversar?</p>
+            <div class="pick" id="pick" role="group" aria-label="Escolha uma solução">
+              <button aria-pressed="false">Next Brand</button>
+              <button aria-pressed="false">Next Social</button>
+              <button aria-pressed="false">Next Events</button>
+              <button aria-pressed="false">Next Live</button>
+              <button aria-pressed="false">Next Music</button>
+              <button aria-pressed="false">Next Studio</button>
+              <button aria-pressed="false">Ainda não sei</button>
+            </div>
+            <a class="wa" id="wa" href="https://wa.me/5551998337999" target="_blank" rel="noopener">Chamar no WhatsApp <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="contact__list">
+            <li><span>WhatsApp</span><a href="https://wa.me/5551998337999" target="_blank" rel="noopener">+55 51 99833-7999</a></li>
+            <li><span>E-mail</span><button class="copy" data-copy="nextfilm.pro@gmail.com">nextfilm.pro@gmail.com <small>copiar</small></button></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/thenextfilm/" target="_blank" rel="noopener">@thenextfilm</a></li>
+            <li><span>Bases</span>Florianópolis-SC e São Paulo-SP</li>
+            <li><span>Carreiras</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSd_YXBiHmSDJcApWidNg9Skj6roICY15HrHHAEjS_vP8SUxUw/viewform?usp=header" target="_blank" rel="noopener">Trabalhe com a gente ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="ft__word" aria-hidden="true">NEXT FILM</div>
+    <div class="wrap ft__row">
+      <span>© <span id="ano">2026</span> Next Film</span>
+      <span>Estúdio audiovisual · Florianópolis · São Paulo</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span>Play</span></div>
+
+  <dialog class="lb" id="lb" aria-label="Vídeo">
+    <button class="lb__x" aria-label="Fechar">×</button>
+    <div class="lb__frame"></div>
+  </dialog>
+
+  <script src="estudio.js" defer></script>
+</body>
+</html>
