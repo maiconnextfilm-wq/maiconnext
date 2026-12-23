@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Equipe Next</title>
+<meta name="claude:search" content="Mapa da equipe da Next: organograma e fluxo de trabalho com sete áreas, do primeiro contato ao pagamento. Mostra o que cada funcionário de IA faz, o que passa adiante, o que o dono decide e a rotina da semana. Visual preto, papel claro e laranja.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141110);--ink:light-dark(#17130f,#f6f0ea);--mute:light-dark(#62574f,#b3a79e);--line:light-dark(#dcd3cb,#3a322d);--soft:light-dark(#f4efea,#1f1a18);--or:#e9390a;--orink:light-dark(#c42d04,#ff7a50)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,54px)}h2{font-size:clamp(32px,4vw,44px);margin-bottom:8px}h3{font-size:27px}
+p{margin:0;max-width:66ch}.sub{color:var(--mute);margin-bottom:26px}
+.hero{background:#100d0c;color:#f8f2ec;padding-block:clamp(26px,3.5vw,48px)}.hero .sub{color:#c4b8ae;margin:8px 0 24px}
+/* mapa */
+.map{display:grid;gap:10px}
+.map a{color:inherit;text-decoration:none;display:block;border-radius:6px;padding:14px 16px}
+.map a:hover{filter:brightness(1.1)}a:focus-visible,button:focus-visible{outline:3px solid #ffb59c;outline-offset:2px}
+.map b{font:700 25px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;display:block}
+.map small{font-size:14px;line-height:1.4;display:block;margin-top:4px}
+.dono{background:#f8f2ec;color:#17130f;border-radius:6px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.dono small{margin:0}
+.map .ger{background:#3a302b}.map .fin{background:#3a302b;grid-column:2/5}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 0}
+.st{display:flex;flex-direction:column}
+.map .st a{background:var(--or);color:#fff;flex:1;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);padding:22px 24px 22px 30px;border-radius:0}
+.map .st:first-child a{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%);padding-left:16px}
+.hand{font-size:14px;line-height:1.35;color:#ffb59c;padding:8px 14px 0 16px;text-align:right}
+.flow .volta{grid-column:1/-1;border:2px dashed #e9390a;border-top:0;height:38px;margin:0 10% 0 30%;position:relative;border-radius:0 0 8px 8px}
+.volta span{position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);background:#100d0c;padding:0 12px;font-size:14px;white-space:nowrap}
+.volta:before{content:"";position:absolute;left:-8px;top:-9px;border:7px solid transparent;border-top:0;border-bottom:10px solid #e9390a}
+.under{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:18px}
+@media(max-width:860px){.flow,.under{display:grid;grid-template-columns:minmax(0,1fr)}.map .fin{grid-column:1}.under{margin-top:22px}
+.map .st a,.map .st:first-child a{clip-path:none;border-radius:6px;padding:14px 16px}.hand{text-align:left;padding:8px 0 0 16px}.hand:before{content:"↓ "}
+.volta{margin:0!important}.volta:before{display:none}.volta span{white-space:normal;width:max-content;max-width:90%}}
+/* passos */
+.steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:110px 150px minmax(0,1fr) minmax(0,1fr);gap:6px 22px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps .q{font-weight:600}.steps .a{font:700 21px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--orink)}
+.steps .m{color:var(--mute)}.steps .m b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.steps li{grid-template-columns:auto 1fr}.steps li div{grid-column:1/-1}}
+/* funcionarios */
+.soft{background:var(--soft)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px}
+.f{background:var(--bg);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.f:first-child{grid-column:1/-1}.f header{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.f code{font:600 15px ui-monospace,Menlo,monospace;color:var(--orink)}
+.f ul{margin:0;padding-left:18px}.f li{margin:3px 0}.f .no{color:var(--mute);font-size:15px}
+.ask{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);border-radius:6px;align-items:center}
+.ask span{padding:10px 12px;font-size:15px}.ask button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border:0;border-left:1px solid var(--line);background:none;color:var(--orink);cursor:pointer}
+/* decide */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0}.two>div{padding:clamp(22px,3vw,36px)}
+.two ul{margin:14px 0 0;padding-left:20px}.two li{margin:7px 0}.eq{background:var(--soft)}.mc{background:var(--or);color:#fff}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.wk div{border-top:3px solid var(--or);padding-top:12px}.wk p{font-size:15px;margin-top:6px}
+.all{margin-bottom:26px;font-size:17px}@media(max-width:860px){.wk{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}}
+.end{background:#100d0c;color:#f8f2ec}.end ol{margin:14px 0 0;padding-left:22px;max-width:70ch}.end li{margin:8px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<section class="band hero"><div class="in">
+<h1>Cada projeto passa de mão em mão até virar o próximo</h1>
+<p class="sub">A equipe da Next tem sete funcionários de IA, um por área. Toque em um para ver o que ele faz.</p>
+<div class="map">
+<div class="dono"><b>Maicon</b><small>Decide preço, aprova o corte, fala com o cliente e dirige.</small></div>
+<a class="ger" href="#gerente"><b>Gerente</b><small>Olha todas as áreas, monta o dia e aponta o que parou.</small></a>
+<div class="flow" id="flow"><div class="volta"><span>Cliente entregue volta para o Comercial</span></div></div>
+<div class="under"><a class="fin" href="#financeiro"><b>Financeiro</b><small>Acompanha do fechamento à entrega: sinal antes de gravar, saldo depois de aprovar.</small></a></div>
+</div></div></section>
+
+<section class="band"><div class="in"><h2>Um aftermovie, do primeiro contato ao pagamento</h2>
+<p class="sub">Exemplo ilustrativo de como a passagem funciona. Os prazos mudam em cada projeto.</p>
+<ol class="steps" id="steps"></ol></div></section>
+
+<section class="band soft"><div class="in"><h2>Quem faz o quê</h2>
+<p class="sub">Para chamar, digite o comando e o pedido na mesma mensagem.</p><div class="team" id="team"></div></div></section>
+
+<section><div class="two">
+<div class="eq"><h2>A equipe prepara</h2><ul><li>Lista de contatos com a mensagem escrita</li><li>Resposta, orçamento e proposta</li><li>Ordem do dia, checklist e aviso de conflito de data</li><li>Fila de edição, lista de ajustes e conferência do vídeo</li><li>Ideia, legenda e calendário de posts</li><li>Cobrança escrita e conta de quanto sobra</li><li>Atualização dos painéis</li></ul></div>
+<div class="mc"><h2>O Maicon decide</h2><ul><li>Enviar qualquer mensagem para fora</li><li>Preço fora da tabela e desconto acima do limite</li><li>Aceitar ou recusar um projeto</li><li>Contratar freelancer</li><li>Direção, gravação e corte final</li><li>Publicar, pagar e confirmar que o dinheiro caiu</li></ul></div>
+</div></section>
+
+<section class="band"><div class="in"><h2>A semana</h2>
+<p class="all"><strong>Todo dia útil:</strong> o Gerente abre a manhã com até cinco tarefas, a Prospecção separa dez contatos e quem respondeu vem primeiro.</p>
+<div class="wk" id="wk"></div></div></section>
+
+<section class="band end"><div class="in"><h2>Três regras que fazem funcionar</h2>
+<ol><li><strong>Tudo passa pelo painel.</strong> Se o projeto não está na planilha, ninguém sabe que ele existe.</li><li><strong>Todo item tem próximo passo e data.</strong> Sem os dois, o Gerente aponta como parado.</li><li><strong>WhatsApp e Instagram precisam ser contados.</strong> A equipe não lê essas conversas. Cole a mensagem ou mande o print que ela responde e atualiza.</li></ol></div></section>
+
+<script>{
+const $=i=>document.getElementById(i);
+const flow=[["prospeccao","Prospecção","Acha quem abordar e escreve a mensagem.","Respondeu"],["comercial","Comercial","Conversa, orça e fecha.","Fechou e pagou o sinal"],["producao","Produção","Deixa a gravação pronta.","Gravou e fez backup"],["edicao","Edição","Ordena, confere e entrega.","Cliente aprovou"],["marketing","Marketing","Transforma entrega em post e case.","Novo pedido"]];
+$("flow").insertAdjacentHTML("afterbegin",flow.map(f=>`<div class="st"><a href="#${f[0]}"><b>${f[1]}</b><small>${f[2]}</small></a><div class="hand">${f[3]}</div></div>`).join(""));
+$("steps").innerHTML=[
+["Dia 1","Prospecção","Acha uma casa com festa marcada e escreve a mensagem citando a data.","Envia no Instagram"],
+["Dia 2","Comercial","A casa respondeu. Escreve a resposta, pergunta o que falta e monta a proposta.","Aprova o valor e envia"],
+["Dia 4","Financeiro","Registra o valor e a data do sinal. Sem sinal, a data não fica reservada.","Confirma que caiu"],
+["Dia 10","Produção","Fecha equipe, equipamento, horários e ordem do dia.","Aprova a equipe"],
+["Dia 14","Produção","Tem a lista de takes obrigatórios e o backup em dois lugares.","Dirige e grava"],
+["Dia 17","Edição","Confere nome, data, logo, som e formatos antes de sair.","Edita e aprova o corte"],
+["Dia 20","Financeiro","Cliente aprovou: escreve a cobrança do saldo.","Envia a cobrança"],
+["Dia 21","Marketing","Monta o post e o case, se o cliente liberou.","Aprova e publica"],
+["Dia 25","Comercial","Pede um depoimento e oferece a próxima festa ou um plano mensal.","Envia"]
+].map(s=>`<li><span class="q">${s[0]}</span><span class="a">${s[1]}</span><div>${s[2]}</div><div class="m"><b>Maicon:</b> ${s[3].charAt(0).toLowerCase()+s[3].slice(1)}</div></li>`).join("");
+const T=[
+["gerente","Gerente",["Lê os painéis, a agenda e o radar","Entrega até cinco tarefas em ordem","Acha lead esquecido, prazo vencido e data dupla"],"Não mexe no trabalho das áreas: chama o responsável.","o que eu faço hoje?"],
+["prospeccao","Prospecção",["Separa dez contatos por dia, com mensagem pronta","Controla o follow-up de quem não respondeu","Busca lead novo quando a fila baixa"],"Não envia mensagem nem fala de preço.","monta os 10 de hoje"],
+["comercial","Comercial",["Escreve a resposta para o cliente","Qualifica, orça e monta a proposta","Cobra retorno e reativa cliente antigo"],"Não dá desconto acima do limite.","responde esse cliente: "],
+["producao","Produção",["Avisa quando duas gravações caem no mesmo dia","Define o que precisa estar pronto 7, 3 e 1 dia antes","Faz a ordem do dia em uma página"],"Não contrata ninguém sem aprovação.","prepara a gravação de sábado"],
+["edicao","Edição",["Ordena a fila pelo prazo e pelo que libera pagamento","Transforma áudio e mensagem em lista de ajustes","Confere o arquivo antes de ir para o cliente"],"Não substitui o corte e a direção do Maicon.","organiza esses ajustes: "],
+["marketing","Marketing",["Planeja três posts por semana","Escreve legenda e ideia de arte","Monta o case de cada entrega"],"Não inventa número nem depoimento.","planeja os posts da semana"],
+["financeiro","Financeiro",["Mostra o que falta receber e o que atrasou","Escreve a cobrança","Calcula quanto sobra em cada projeto"],"Não acessa o banco nem paga contas.","quem está me devendo?"]];
+$("team").innerHTML=T.map(t=>`<article class="f" id="${t[0]}"><header><h3>${t[1]}</h3><code>/${t[0]}</code></header><ul>${t[2].map(x=>`<li>${x}</li>`).join("")}</ul><p class="no">${t[3]}</p><div class="ask"><span>/${t[0]} ${t[4].trim()}${t[4].endsWith(" ")?" …":""}</span><button type="button" data-c="/${t[0]} ${t[4]}" aria-label="Copiar pedido para ${t[1]}">Copiar</button></div></article>`).join("");
+$("team").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent="Copiado"}catch{b.textContent="Não copiou"}setTimeout(()=>b.textContent="Copiar",1500)});
+$("wk").innerHTML=[["Segunda","Gerente fecha o plano da semana. Comercial zera quem ficou sem resposta."],["Terça","Comercial faz o follow-up das propostas. Marketing planeja os posts."],["Quarta","Produção confere as gravações dos próximos 30 dias."],["Quinta","Edição revisa a fila e avisa se algum prazo não cabe."],["Sexta","Financeiro mostra o que entrou e o que falta. Gerente conta a semana."]].map(d=>`<div><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join("");
+}</script></body></html>

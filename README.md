@@ -29,3 +29,7 @@ Cards de vidro neon com os serviços da Next Creators girando em órbita 3D ao r
 
 Os cards (títulos, cores, ícones) ficam no array `CARDS` de `src/Baloes.tsx`.
 A pasta `public/clip/` não vai para o git (vídeo pessoal e ~480 MB de PNGs).
+
+## Equipe Next
+
+O repositório também guarda os funcionários de IA da Next (`/gerente`, `/comercial`, `/edicao`...). Veja [`equipe/README.md`](equipe/README.md).
